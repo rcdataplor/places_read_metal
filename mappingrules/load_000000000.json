@@ -1,0 +1,115 @@
+{
+  "rules": [
+    {
+      "rule-type": "selection",
+      "rule-id": "1",
+      "rule-name": "1",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "places"
+      },
+      "rule-action": "include",
+      "filters": [
+        {
+          "filter-type": "source",
+          "column-name": "id",
+          "filter-conditions": [
+            {
+              "filter-operator": "lte",
+              "value": "39999999"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rule-type": "table-settings",
+      "rule-id": "2",
+      "rule-name": "2",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "places"
+      },
+      "parallel-load": {
+        "type": "ranges",
+        "columns": [
+          "id"
+        ],
+        "boundaries": [
+          [
+            "0000000"
+          ],
+          [
+            "2000000"
+          ],
+          [
+            "4000000"
+          ],
+          [
+            "6000000"
+          ],
+          [
+            "8000000"
+          ],
+          [
+            "10000000"
+          ],
+          [
+            "12000000"
+          ],
+          [
+            "14000000"
+          ],
+          [
+            "16000000"
+          ],
+          [
+            "18000000"
+          ],
+          [
+            "20000000"
+          ],
+          [
+            "22000000"
+          ],
+          [
+            "24000000"
+          ],
+          [
+            "26000000"
+          ],
+          [
+            "28000000"
+          ],
+          [
+            "30000000"
+          ],
+          [
+            "32000000"
+          ],
+          [
+            "34000000"
+          ],
+          [
+            "36000000"
+          ],
+          [
+            "38000000"
+          ]
+        ]
+      }
+    },
+    {
+      "rule-type": "transformation",
+      "rule-id": "3",
+      "rule-name": "3",
+      "rule-action": "rename",
+      "rule-target": "table",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "places"
+      },
+      "value": "places"
+    }
+  ]
+}

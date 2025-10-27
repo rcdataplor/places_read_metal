@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "rule-type": "selection",
+      "rule-id": "1888",
+      "rule-name": "1888",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "place_deliveries"
+      },
+      "rule-action": "include",
+      "filters": []
+    }
+  ]
+}

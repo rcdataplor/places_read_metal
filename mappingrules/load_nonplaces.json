@@ -1,0 +1,206 @@
+{
+  "rules": [
+    {
+      "rule-type": "selection",
+      "rule-id": "1",
+      "rule-name": "1",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "volume_upgrades"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "2",
+      "rule-name": "2",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "states"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+
+
+    { 
+      "rule-type": "selection",
+      "rule-id": "3",
+      "rule-name": "3",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "spatial_ref_sys"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+
+
+    {
+      "rule-type": "selection",
+      "rule-id": "4",
+      "rule-name": "4",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "sample_places"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "5",
+      "rule-name": "5",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "purgatory_places"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "6",
+      "rule-name": "6",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "profanity_words"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "7",
+      "rule-name": "7",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "places_volume_upgrades"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "8",
+      "rule-name": "8",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "merge_events"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "9",
+      "rule-name": "9",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "leads"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "10",
+      "rule-name": "10",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "gmaps_error_places"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "11",
+      "rule-name": "11",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "data_sources"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "12",
+      "rule-name": "12",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "countries"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "13",
+      "rule-name": "13",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "clustered_coordinates"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "14",
+      "rule-name": "14",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "brands"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "15",
+      "rule-name": "15",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "brand_websites"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "16",
+      "rule-name": "16",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "brand_names"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "17",
+      "rule-name": "17",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "brand_data_sources"
+      },
+      "rule-action": "include",
+      "filters": []
+    },
+    {
+      "rule-type": "selection",
+      "rule-id": "18",
+      "rule-name": "18",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "avoid"
+      },
+      "rule-action": "include",
+      "filters": []
+    }
+  ]
+}

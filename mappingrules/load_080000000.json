@@ -1,0 +1,116 @@
+{
+  "rules": [
+    {
+      "rule-type": "selection",
+      "rule-id": "1",
+      "rule-name": "1",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "places"
+      },
+      "rule-action": "include",
+      "filters": [
+        {
+          "filter-type": "source",
+          "column-name": "id",
+          "filter-conditions": [
+            {
+              "filter-operator": "between",
+              "start-value": "80000000",
+              "end-value": "119999999"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rule-type": "table-settings",
+      "rule-id": "2",
+      "rule-name": "2",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "places"
+      },
+      "parallel-load": {
+        "type": "ranges",
+        "columns": [
+          "id"
+        ],
+        "boundaries": [
+          [
+            "80000000"
+          ],
+          [
+            "82000000"
+          ],
+          [
+            "84000000"
+          ],
+          [
+            "86000000"
+          ],
+          [
+            "88000000"
+          ],
+          [
+            "90000000"
+          ],
+          [
+            "92000000"
+          ],
+          [
+            "94000000"
+          ],
+          [
+            "96000000"
+          ],
+          [
+            "98000000"
+          ],
+          [
+            "100000000"
+          ],
+          [
+            "102000000"
+          ],
+          [
+            "104000000"
+          ],
+          [
+            "106000000"
+          ],
+          [
+            "108000000"
+          ],
+          [
+            "110000000"
+          ],
+          [
+            "112000000"
+          ],
+          [
+            "114000000"
+          ],
+          [
+            "116000000"
+          ],
+          [
+            "118000000"
+          ]
+        ]
+      }
+    },
+    {
+      "rule-type": "transformation",
+      "rule-id": "3",
+      "rule-name": "3",
+      "rule-action": "rename",
+      "rule-target": "table",
+      "object-locator": {
+        "schema-name": "public",
+        "table-name": "places"
+      },
+      "value": "places"
+    }
+  ]
+}
